@@ -13,6 +13,9 @@ Sorry, but there is no web demo as the file is too big.
 Download the game here, it talks thoroughly about how to download it:
 https://github.com/ciklole/Paralysis/releases/tag/v0.67
 
+###Important:
+i used ai to help me with debugging, and like helping me with copy pasting a map since the map was big, and it was slow on my pc. and i used it to put the repos since i dont know how to put files that are above the cap to put in the repos, since there is like limit of 1 gb per file. That was all. And last time I checked, the AI time for debugging was listed in hackatime.
+
 Oh I almost forgot, here is the video on how to complete it: https://www.youtube.com/watch?v=OXmvZFuc2tA&t=22s
 
 Controls:
